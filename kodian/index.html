@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kodian Gizlilik Politikası</title>
+<style>
+  :root { color-scheme: light dark; --ink:#1c2c54; --muted:#5b6478; --line:#e3e6ee; --bg:#fbfaf7; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e8ecf6; --muted:#a8b0c2; --line:#2c3446; --bg:#141821; } }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 2.2em 0 .4em; }
+  p, li { color: var(--ink); }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: .95rem; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: color-mix(in srgb, var(--line) 50%, transparent); }
+  a { color: #d4704f; }
+  .wrap { overflow-x: auto; }
+</style>
+</head>
+<body><main>
+<h1>Kodian Gizlilik Politikası</h1>
+<p>Son güncelleme: 27 Kasım 2026</p>
+<p>Bu politika, Kodian mobil uygulamasının (iOS ve Android) hangi verileri nasıl işlediğini açıklar.
+Uygulamayı geliştiren ve veri sorumlusu: Yunus Emre Taşdemir, yetsdmr@gmail.com.</p>
+<h2>1. Kısaca</h2>
+<ul>
+<li>Kodian'ı kullanmak için hesap açman gerekmez.</li>
+<li>Öğrenme ilerlemen (kelimeler, tekrar planı, seri, ayarlar) yalnızca telefonunda saklanır.</li>
+<li>Konuşma alıştırmalarındaki ses kaydın telefondan çıkmaz; soru geçince silinir.</li>
+<li>Reklam yok, uygulama içi satın alma yok. Verilerin satılmaz ve reklam için kullanılmaz.</li>
+<li>Uygulamayı geliştirmek için anonim kullanım ve çökme verisi toplanır (Firebase).</li>
+</ul>
+<h2>2. Telefonunda kalan veriler</h2>
+<p>Kelime ilerlemen, tekrar geçmişin, konuşma alıştırması puanların, hedeflerin, hatırlatıcı saatlerin ve çocuk
+modu ilerlemesi ile ebeveyn PIN'inin özeti (PIN'in kendisi değil) yalnızca cihazındaki uygulama
+veritabanında tutulur. Bu veriler bize gönderilmez ve işletim sisteminin bulut yedeğine dahil edilmez.</p>
+<p>İstersen "Ayarlar → Senkronizasyon ve yedek" ekranından bir yedek dosyası oluşturup kendin saklayabilirsin
+(ör. iCloud Drive, Google Drive). Bu dosyanın nereye gideceğine sen karar verirsin; biz erişemeyiz.</p>
+<h2>3. Mikrofon ve konuşma tanıma</h2>
+<p>Konuşma alıştırmalarında mikrofon, söylediğin kelime ya da cümlenin doğru anlaşılıp anlaşılmadığını
+denetlemek için kullanılır. Kaydı sonradan dinleyebilmen için ses o soru boyunca cihazda geçici bir dosyada
+tutulur ve soru geçince silinir. Ses bize gönderilmez.</p>
+<p>Konuşmanın metne çevrilmesi, telefonunun işletim sisteminin konuşma tanıma servisiyle yapılır (iOS'ta Apple,
+Android'de cihazdaki tanıyıcı, çoğunlukla Google). Destekleyen cihazlarda tanıma tamamen telefonda yapılır;
+desteklemeyenlerde ses bu servisin sunucusuna gidebilir ve ilgili şirketin gizlilik politikasına tabidir.
+Mikrofon iznini istediğin zaman telefonunun ayarlarından kapatabilirsin; uygulamanın diğer bölümleri çalışmaya
+devam eder.</p>
+<h2>4. Analiz, çökme raporları ve bildirimler</h2>
+<p>Uygulamayı iyileştirmek için Google Firebase hizmetlerini kullanıyoruz:</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Hizmet</th>
+<th>Ne toplanır</th>
+<th>Neden</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Firebase Analytics</td>
+<td>Hangi ekranların ve özelliklerin kullanıldığı, uygulama sürümü, cihaz modeli, işletim sistemi, ülke (IP'den yaklaşık), rastgele bir uygulama örneği kimliği</td>
+<td>Hangi özelliklerin işe yaradığını anlamak</td>
+</tr>
+<tr>
+<td>Firebase Crashlytics</td>
+<td>Çökme anındaki teknik bilgiler (hata kaydı, cihaz modeli, işletim sistemi, uygulama sürümü)</td>
+<td>Hataları düzeltmek</td>
+</tr>
+<tr>
+<td>Firebase Cloud Messaging</td>
+<td>Bildirim gönderebilmek için cihaz belirteci</td>
+<td>Duyuru bildirimleri</td>
+</tr>
+<tr>
+<td>Firebase App Check</td>
+<td>Cihazın gerçek uygulamayı çalıştırdığını doğrulayan belirteç</td>
+<td>Kötüye kullanımı önlemek</td>
+</tr>
+</tbody>
+</table></div>
+<p>Bu veriler adına, e-postana ya da telefon numarana bağlanmaz. Reklam kimliği (IDFA / Android Advertising ID)
+okunmaz; reklam kişiselleştirme sinyalleri kapalıdır. Kullanıcıları başka şirketlerin uygulamaları veya
+web siteleri arasında izlemeyiz.</p>
+<p>Google, bu verileri bizim adımıza işleyen hizmet sağlayıcıdır:
+https://firebase.google.com/support/privacy</p>
+<p>Günlük çalışma hatırlatıcısı ve "günün kelimesi" bildirimleri telefonda yerel olarak zamanlanır; bunun için
+sunucuya veri gönderilmez.</p>
+<h2>5. Uygulama güncelleme denetimi</h2>
+<p>iOS'ta uygulama, App Store'da daha yeni bir sürüm olup olmadığını Apple'ın herkese açık sorgulama adresinden
+(itunes.apple.com) denetler. Android'de bu denetimi Google Play yapar. Bu sorgularda kişisel veri gönderilmez.</p>
+<h2>6. Çocuklar</h2>
+<p>Kodian'da, bir ebeveynin açabildiği ve 4 haneli bir PIN ile koruduğu isteğe bağlı bir <strong>Çocuk Modu</strong>
+bulunur. Çocuk modunda:</p>
+<ul>
+<li>reklam, satın alma, sohbet ya da dış bağlantı yoktur,</li>
+<li>çocuktan ad, yaş, fotoğraf, konum gibi kişisel bilgi istenmez,</li>
+<li>ilerleme yalnızca cihazda saklanır,</li>
+<li>yukarıda anlatılan anonim kullanım ve çökme verisi, reklam kimliği olmadan toplanmaya devam eder.</li>
+</ul>
+<p>Çocuğunuzla ilgili bir verinin silinmesini isterseniz Çocuk Modu'ndaki "Ebeveyn Paneli → Çocuk ilerlemesini
+sıfırla" seçeneğini kullanabilir ya da bize yazabilirsiniz.</p>
+<h2>7. Saklama süresi ve silme</h2>
+<ul>
+<li>Cihazdaki veriler: Uygulamayı silmen ya da "Ayarlar → Tüm ilerlemeyi sıfırla" seçeneği hepsini siler.</li>
+<li>Firebase Analytics verileri en fazla 14 ay, Crashlytics çökme kayıtları en fazla 90 gün saklanır.</li>
+<li>Analiz verilerinin silinmesini istersen yetsdmr@gmail.com adresine yaz; uygulamadaki Ayarlar ekranında
+  görünen sürüm bilgisini eklemen yeterli.</li>
+</ul>
+<h2>8. Haklarınız</h2>
+<p>KVKK (6698 sayılı Kanun) ve GDPR kapsamında verilerine erişme, düzeltilmesini ya da silinmesini isteme, işlemeye
+itiraz etme haklarına sahipsin. Talebin için yetsdmr@gmail.com adresine yazabilirsin; en geç 30 gün
+içinde yanıt veririz.</p>
+<h2>9. Değişiklikler</h2>
+<p>Bu politika değişirse güncel sürüm bu sayfada yayımlanır ve "Son güncelleme" tarihi değişir. Hesapla
+senkronizasyon gibi yeni veri toplayan bir özellik eklenirse, özellik açılmadan önce bu sayfa güncellenir.</p>
+<h2>10. İletişim</h2>
+<p>Yunus Emre Taşdemir · yetsdmr@gmail.com</p>
+</main></body>
+</html>
